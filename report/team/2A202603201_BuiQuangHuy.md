@@ -4,7 +4,7 @@
 
 - Họ tên: Bùi Quang Huy
 - MSSV: 2A202603201
-- Email: ...
+- Email: 91527494+qhuyyy@users.noreply.github.com
 - STT trong nhóm (khớp `3.json`): 3
 - Khúc phụ trách (frame): 7–11
 - Vai trò trong nhóm: Giữ sổ ID
