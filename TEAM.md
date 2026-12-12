@@ -15,7 +15,7 @@ Số thứ tự (`STT`) trong bảng này khớp với tên tệp cá nhân `1.j
 | 1 | Nguyễn Bảo Khánh | 2A202603191 | chưa điền | 0–3 | Trưởng nhóm |
 | 2 | Lê Ngọc Dũng | 2A202603103 | chưa điền | 3–7 | Giữ guideline |
 | 3 | Bùi Quang Huy | 2A202603201 | 91527494+qhuyyy@users.noreply.github.com | 7–11 | Giữ sổ ID |
-| 4 | Nguyễn Sỹ Kiên | 2A202603245 | chưa điền | 11–16 | QC |
+| 4 | Nguyễn Sỹ Kiên | 2A202603245 | 26ai.kienns@vinuni.edu.vn | 11–16 | QC |
 | 5 | Nguyễn Xuân Anh | 2A202603101 | chưa điền | 16–24 | Kiểm hướng và kích thước, viết báo cáo |
 
 ## Cá nhân
