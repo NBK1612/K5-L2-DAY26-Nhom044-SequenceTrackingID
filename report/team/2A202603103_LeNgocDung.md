@@ -29,8 +29,6 @@
 - Ghi nhận khác: `QUYET_DINH.md` (13 quyết định ghi cho khúc 3–7), `SO_ID.csv`, `KIEM_CHEO.md`
 
 ## 5. Tự đánh giá và bài học rút ra
-
-- Pre-label giúp dựng khối nhanh nhưng không thay được bước soát: lỗi thực tế gặp là khối lơ lửng do ước lượng mặt đất sai, nhận nhầm tán cây thành người, và kích thước một vật bị lệch giữa các frame sau khi chỉnh tay.
 - Với xe đứng yên, gộp điểm của nhiều frame cho khối khít hơn và giữ được một vị trí, một kích thước cố định, đúng yêu cầu của Phase 2.
 - Người thấy rõ trong ảnh chưa chắc có đủ 10 điểm LiDAR, và ngược lại người bị xe che vẫn có thể đủ điểm; cần đếm điểm trong khối và soát lại theo ảnh camera để tránh cả khối thừa lẫn bỏ sót.
 - Guideline chưa có lớp xe buýt; ca này cần chốt sớm cho cả nhóm và ghi vào sổ để các khúc gán thống nhất.
