@@ -1,30 +1,37 @@
-# Báo cáo cá nhân · Day 23
+# Báo cáo cá nhân — Lê Ngọc Dũng - 2A202603103
 
+## 1. Thông tin thành viên
+
+- Họ tên: Lê Ngọc Dũng
 - MSSV: 2A202603103
-- Họ và tên: Lê Ngọc Dũng
-- Tên nhóm: Nhom044 (K5 · L2)
+- Email: chưa điền
+- STT trong nhóm (khớp `2.json`): 2
+- Khúc phụ trách (frame): 3–7
+- Vai trò trong nhóm: Giữ guideline
 
-## Phần việc và bằng chứng
+## 2. Phần việc phụ trách
 
-Tôi phụ trách **xác nhận cờ, tổng hợp `ket-qua/issue_list.csv`, viết Ô 4 (`report/team/group_report.md`) và hoàn thiện `ket-qua/prompt_ai.md`**.
+- Gán cuboid (Phase 1) và tracking, cấp `gid` (Phase 2) cho khúc frame 3–7. Frame 3 gối với người 1 (Nguyễn Bảo Khánh), frame 7 gối với người 3 (Bùi Quang Huy).
+- Giữ guideline: quản lý `QUYET_DINH.md`, ghi các ca khó, cách chốt và frame ví dụ.
+- Kiểm chéo khúc của người 3 (frame 7–11) và ghi kết quả vào `KIEM_CHEO.md`.
 
-- **Tổng hợp `ket-qua/issue_list.csv`:**
-  - Lập danh sách 44 issue (`I-001` đến `I-044`) bao phủ toàn bộ 65/65 cờ của `ket-qua/report_CAB-B01.csv` (trong đó gồm đủ 10 cờ OMS mức `cao`, 5 cờ OMS mức `tb`, 21 cờ DMS và 29 cờ Hồ sơ).
-  - Đảm bảo mỗi dòng có đủ ảnh cắt trong `ket-qua/issue/` (hoặc bảng/khóa dòng/cột với cờ hồ sơ và bảng DMS), điều khoản guideline tương ứng, quyết định (`loi_that`), người xử lý và việc cần làm cụ thể.
-  - Ghi chú rõ các cặp cờ cùng gốc (ví dụ I-015/I-016 ngáp lệch, I-022 `ear_vs_nhan` và `su_kien_vs_frame`, I-011 `ghe_tre_lech` và `seat_theo_hong`).
-- **Tổng hợp Ô 4 và quyết định lô (`report/team/group_report.md`):**
-  - Thống kê đầy đủ số mục quét, số cờ và số cờ mức cao cho cả 3 phần: Hồ sơ (29 cờ, 26 cao), DMS (21 cờ, 13 cao), OMS (15 cờ, 10 cao).
-  - Ghi rõ phương pháp kiểm tay (mở 65/65 cờ và thêm mẫu 8 mục không bị cờ: 4 ảnh OMS 6, 10, 25, 39 và 4 clip DMS ngoài đoạn cờ), nêu rõ rủi ro bỏ lọt (box lỏng, người/vật không có nhãn, `head`/`gaze` sai, đảo L/R cổ tay).
-  - Đưa ra quyết định **Rework** kèm 6 việc phải hoàn tất trước khi gửi khách (xoá 5 clip `P021`, tạm giữ 14 clip thiếu/lỗi phiếu, ẩn danh tên/GPS/biển số, sửa chia tập `syn_0001..0003` và `P002`, sửa 30 issue DMS/OMS, thu bổ sung 3 ô ma trận khẩu trang).
-- **Quy tắc nhờ AI (`ket-qua/prompt_ai.md`):**
-  - Viết prompt 4 phần (dữ liệu vào, quy tắc bám guideline Ô 2, định dạng `flag(...)`, ràng buộc) chỉ dùng schema và dữ liệu giả danh `P9xx`/`C9xx`.
-  - Ghi nhận kết quả chạy `tests/test_prompt_ai.py`: 5 ca sai ra đủ 5 cờ đúng mã, 5 ca đúng (gồm synthetic và phiếu hợp lệ) ra 0 cờ.
-- **Kiểm chéo:** Kiểm chéo phần Hồ sơ của Nguyễn Xuân Anh và rà soát đối chiếu số liệu giữa `report_CAB-B01.csv`, `issue_list.csv` và `group_report.md`.
+## 3. Đóng góp cụ thể
 
-## Điều rút ra
+- **Hiệu chỉnh (frame 0 và 12):** cập nhật sau buổi hiệu chỉnh của nhóm (số vật mỗi người gán, các điểm khác nhau và cách chốt).
+- **Phase 1 (cuboid):** gán 18 vật, 87 khối trong frame 3–7: 4 xe con đỗ bên trái (xe D chỉ gán ở frame 5–7 khi vào trong 40 m), 1 xe buýt (gán `Van`), 1 xe van đi ngược chiều, 1 người đi xe đạp và 11 người đi bộ (nhóm 5 người đi cạnh nhau bên phải, 2 người đi sát vai sau xe A, 1 người gần cột, 3 người ở xa). Dùng pre-label sinh tự động từ point cloud (lọc mặt đất, phân cụm, gộp điểm nhiều frame cho xe đỗ), sau đó tự soát từng frame trên ba hình chiếu và ảnh camera trong CVAT: sửa kích thước xe A, xe B, xe đạp, tách thêm 1 người ở xa, bổ sung 2 người sau xe A bị sót ở bản nháp. Rà lần cuối để mỗi vật giữ một kích thước, một hướng, đáy chạm mặt đất, không còn khối chồng nhau; bỏ 2 khối người không đủ 10 điểm LiDAR.
+- **Kiểm chéo & sửa lỗi:** cập nhật sau khi kiểm khúc frame 7–11 của người 3 và đối chiếu frame gối 3 (với người 1) và 7 (với người 3).
+- **Phase 2 (tracking & `gid`):** gộp 18 vật thành 18 Track trong frame 3–7; người gần cột bị che ở frame 4 được giữ trong cùng một Track với `Occluded`; nhận `gid` của các vật ở frame 3 từ người 1 rồi mới cấp số mới, ghi số mới vào `SO_ID.csv`.
 
-**Sự khác biệt giữa "65 cờ" trên script và "44 issue" khi giao việc cho team sửa lỗi.**
+## 4. Bằng chứng
 
-- Một lỗi thực tế có thể kích hoạt nhiều quy tắc cùng lúc (ví dụ sự kiện ngáp đặt lệch ở `cab_1001` tạo cả `su_kien_vs_frame` và `frame_thieu_su_kien`; hay nhiều clip cùng trỏ về một mã phiếu hỏng như `C021`, `C026`, `C045`).
-- Nếu chuyển nguyên 65 cờ rời rạc cho Annotator hoặc Data steward, người sửa dễ xử lý trùng lặp hoặc sửa nhầm chỗ (như ca `cab_1003` 154–171 cần sửa điểm Bài 3 chứ không sửa nhãn `eye`).
-- Việc gom nhóm theo gốc lỗi trong `issue_list.csv` và nêu rõ phần script không thấy được ở Ô 4 giúp quyết định **Rework** có cơ sở rõ ràng và bám sát thực tế sản xuất.
+- Bản gốc cá nhân: `nop_bai/p1/goc/2.json`, `nop_bai/p2/goc/2.json`
+- Bản sau sửa: `nop_bai/p1/2.json`, `nop_bai/p2/2.json`
+- Ghi nhận khác: `QUYET_DINH.md` (13 quyết định ghi cho khúc 3–7), `SO_ID.csv`, `KIEM_CHEO.md`
+
+## 5. Tự đánh giá và bài học rút ra
+
+- Pre-label giúp dựng khối nhanh nhưng không thay được bước soát: lỗi thực tế gặp là khối lơ lửng do ước lượng mặt đất sai, nhận nhầm tán cây thành người, và kích thước một vật bị lệch giữa các frame sau khi chỉnh tay.
+- Với xe đứng yên, gộp điểm của nhiều frame cho khối khít hơn và giữ được một vị trí, một kích thước cố định, đúng yêu cầu của Phase 2.
+- Người thấy rõ trong ảnh chưa chắc có đủ 10 điểm LiDAR, và ngược lại người bị xe che vẫn có thể đủ điểm; cần đếm điểm trong khối và soát lại theo ảnh camera để tránh cả khối thừa lẫn bỏ sót.
+- Guideline chưa có lớp xe buýt; ca này cần chốt sớm cho cả nhóm và ghi vào sổ để các khúc gán thống nhất.
+- Lần sau nên đối chiếu frame gối với người kề bên ngay khi xong Phase 1 để giảm bất đồng lúc ghép.
