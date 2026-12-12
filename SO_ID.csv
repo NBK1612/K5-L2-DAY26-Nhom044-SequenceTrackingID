@@ -1,1 +1,19 @@
 gid,lop,mo_ta,frame_dau,frame_cuoi,nguoi_cap
+1,Car,Xe hatchback toi mau (xe A) do gan nhat ben trai huong cung chieu,0,13,1
+2,Car,Xe hatchback den Mercedes (xe B) do thu hai ben trai huong nguoc chieu,0,20,1
+3,Van,Xe buyt trang chay cung chieu phia truoc chi thay mat duoi (uncertain=co),0,15,1
+4,Cyclist,Nguoi phu nu di xe dap nguoc chieu lan trai,0,13,1
+5,Pedestrian,Nguoi di bo ao trang quan toi sat long duong nhat trong nhom 5 nguoi via he phai,0,12,1
+6,Pedestrian,Nguoi di bo ao khoac toi quan jean thu 2 tu trai trong nhom 5 nguoi via he phai,0,9,1
+7,Pedestrian,Nguoi di bo toc dai ao nau toi thu 3 trong nhom 5 nguoi via he phai,0,7,1
+8,Pedestrian,Nguoi di bo ao xam quan sang thu 4 trong nhom 5 nguoi via he phai (ra ngoai anh frame 7),0,6,1
+9,Pedestrian,Nguoi di bo ao nau quan toi ngoai cung ben phai trong nhom 5 nguoi via he phai (ra ngoai anh frame 7),0,6,1
+10,Pedestrian,Nguoi di bo ao trang di phia truoc gan cot via he phai (Occluded frame 4 va 9),0,16,1
+11,Pedestrian,Nguoi di bo ao toi mau di phia trong via he trai sau xe A,0,20,1
+12,Pedestrian,Nguoi di bo ao sang mau di sat vai ben ngoai via he trai sau xe A,0,20,1
+13,Pedestrian,Nguoi di bo ao xanh dam quan jean di nguoc chieu o xa via he phai (sat long duong nhat nhom 3 nguoi),0,24,1
+14,Pedestrian,Nguoi di bo ao den quan short ke di nguoc chieu o xa via he phai (o giua nhom 3 nguoi),0,24,1
+15,Pedestrian,Nguoi di bo ao so mi ke xanh trang di nguoc chieu o xa via he phai (ngoai cung ben phai nhom 3 nguoi),0,24,1
+16,Van,Xe thung kin mau xanh duong dam (VW Transporter) di nguoc chieu lan trai,2,22,1
+17,Car,Xe con mau den (xe C) do ben trai sau xe B (bi xe gid 16 che kin o frame 17-20 roi hien lai),9,24,3
+18,Car,Xe hatchback den (xe D) do ben trai sau xe C vao vung <= 40 m tu frame 20,20,24,5
